@@ -1,0 +1,53 @@
+site_name: Industrial Training Daily Diary
+site_description: Week-by-week record of six months of industrial training (Jan–Jul 2026) at Josh Technology Group, Gurugram
+site_author: Rahul Sachdeva
+
+theme:
+  name: material
+  palette:
+    scheme: default
+  features:
+    - navigation.instant
+    - navigation.tracking
+    - navigation.tabs
+    - toc.integrate
+
+nav:
+  - Home: index.md
+  - About: about.md
+  - Training at Josh Technology Group:
+    - Overview: josh-tech-1/overview.md
+    - Week 1: josh-tech-1/week-01.md
+    - Week 2: josh-tech-1/week-02.md
+    - Week 3: josh-tech-1/week-03.md
+    - Week 4: josh-tech-1/week-04.md
+    - Week 5: josh-tech-1/week-05.md
+    - Week 6: josh-tech-1/week-06.md
+    - Week 7: josh-tech-1/week-07.md
+    - Week 8: josh-tech-1/week-08.md
+    - Week 9: josh-tech-1/week-09.md
+    - Week 10: josh-tech-1/week-10.md
+    - Week 11: josh-tech-1/week-11.md
+    - Week 12: josh-tech-1/week-12.md
+    - Week 13: josh-tech-1/week-13.md
+    - Week 14: josh-tech-1/week-14.md
+    - Week 15: josh-tech-1/week-15.md
+    - Week 16: josh-tech-1/week-16.md
+    - Week 17: josh-tech-2/week-17.md
+    - Week 18: josh-tech-2/week-18.md
+    - Week 19: josh-tech-2/week-19.md
+    - Week 20: josh-tech-2/week-20.md
+    - Week 21: josh-tech-2/week-21.md
+    - Week 22: josh-tech-2/week-22.md
+  - Projects: projects.md
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - tables
+  - toc
+
+plugins:
+  - search
+
